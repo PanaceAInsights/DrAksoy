@@ -4,21 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Andrei's PhD Funding Options</title>
-<meta name="description" content="Scholarship, stipend and tuition options for Andrei Dinu-Ionita's PhD at the University of Sydney, with deadlines and next steps.">
+<title>FMH PhD Funding Options</title>
+<meta name="description" content="Scholarships, stipends and tuition routes open to international PhD candidates in the University of Sydney Faculty of Medicine and Health.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap">
 <style>
-/* Layout: summary and next steps first, then the two charts, then one filterable table of every source. */
+/* Layout: one interactive priority matrix, then one filterable list. */
 :root{
   --bg:#f4f6f4; --surface:#ffffff; --ink:#15201b; --muted:#59665f; --line:#dbe2dd; --soft:#eef2ef;
-  --accent:#0d6650; --accent-soft:#e1f0ea;
-  --open:#b3261e; --open-soft:#fbe9e7;
-  --rolling:#1c5bb8; --rolling-soft:#e6eefa;
-  --round:#9a5a06; --round-soft:#fbf0de;
-  --later:#56635c; --later-soft:#eceeed;
-  --create:#6a3d9e; --create-soft:#f0e9f8;
+  --accent:#0d6650; --accent-soft:#e1f0ea; --shade:#eef4f1; --guide:#9aa59f; --grid:#e6ebe8;
+  --s1:#257de0; --s2:#f47230; --s3:#00b894;
+  --open:#b3261e; --open-soft:#fbe9e7; --rolling:#1c5bb8; --rolling-soft:#e6eefa;
+  --round:#9a5a06; --round-soft:#fbf0de; --later:#56635c; --later-soft:#eceeed; --create:#6a3d9e; --create-soft:#f0e9f8;
   --f-display:"Newsreader", Georgia, "Times New Roman", serif;
   --f-body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --f-mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -27,12 +25,10 @@
 @media (prefers-color-scheme: dark){
   :root{
     --bg:#0e1412; --surface:#151d1a; --ink:#e6ece8; --muted:#9aa8a0; --line:#27322d; --soft:#1b2421;
-    --accent:#52c4a1; --accent-soft:#16302a;
-    --open:#ff8a80; --open-soft:#3a1d1b;
-    --rolling:#8ab4f8; --rolling-soft:#1a2740;
-    --round:#f2b45c; --round-soft:#352813;
-    --later:#a9b5ae; --later-soft:#222b27;
-    --create:#c3a3f0; --create-soft:#2a2138;
+    --accent:#52c4a1; --accent-soft:#16302a; --shade:#18221e; --guide:#5f6c66; --grid:#222c28;
+    --s1:#338ced; --s2:#e76624; --s3:#00a888;
+    --open:#ff8a80; --open-soft:#3a1d1b; --rolling:#8ab4f8; --rolling-soft:#1a2740;
+    --round:#f2b45c; --round-soft:#352813; --later:#a9b5ae; --later-soft:#222b27; --create:#c3a3f0; --create-soft:#2a2138;
     color-scheme:dark;
   }
 }
@@ -40,53 +36,40 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.55;
   padding:32px max(16px, env(safe-area-inset-right, 0px)) 56px max(16px, env(safe-area-inset-left, 0px))}
-.wrap{max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+.wrap{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
 a{color:var(--accent);text-underline-offset:2px}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
-h1,h2,h3{margin:0}
-h1,h2{font-family:var(--f-display);font-weight:600;letter-spacing:-0.01em;text-wrap:balance}
-h1{font-size:clamp(30px,4.4vw,46px);line-height:1.08}
+h1,h2{margin:0;font-family:var(--f-display);font-weight:600;letter-spacing:-0.01em;text-wrap:balance}
+h1{font-size:clamp(30px,4.4vw,44px);line-height:1.08}
 h2{font-size:25px;line-height:1.2}
 p{margin:0}
 .eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
-.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
-.section-head{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
-.section-head p{color:var(--muted);font-size:14.5px;max-width:75ch}
+.lede{color:var(--muted);max-width:70ch;margin-top:12px;font-size:16px}
+.section-head{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.section-head p{color:var(--muted);font-size:14.5px;max-width:78ch}
 
-/* Header */
-header{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:end}
-.lede{color:var(--muted);max-width:62ch;margin-top:12px;font-size:16px}
-.facts{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:grid;gap:8px;font-size:13.5px}
-.facts div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:6px}
-.facts div:last-child{border-bottom:0;padding-bottom:0}
-.facts span:first-child{color:var(--muted)}
-.facts span:last-child{text-align:right;font-weight:500}
-.warn{color:var(--open);font-weight:600}
+/* Matrix */
+.chart-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 12px 8px;position:relative}
+.chart-scroll{overflow-x:auto}
+#matrix{display:block;width:100%;min-width:760px;height:auto}
+#matrix text{font-family:var(--f-body);fill:var(--ink)}
+#matrix .axis text{fill:var(--muted);font-size:12px}
+#matrix .quad{fill:var(--muted);font-size:11.5px;font-weight:600;letter-spacing:.06em}
+#matrix .pt-label{font-size:12.5px}
+#matrix .pt-label tspan.n{font-family:var(--f-mono);font-weight:500;fill:var(--muted)}
+#matrix a{cursor:pointer;outline:none}
+#matrix a:hover .pt-label,#matrix a:focus .pt-label{text-decoration:underline}
+#matrix a:focus .mark,#matrix a:hover .mark{stroke-width:3}
+#matrix a:focus .hit{stroke:var(--accent);stroke-width:2}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:center;font-size:13px;color:var(--ink);padding:8px 4px 4px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend svg{flex:none}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);border-radius:8px;padding:8px 10px;font-size:12.5px;line-height:1.45;max-width:280px;box-shadow:0 6px 18px rgba(0,0,0,.18);z-index:5}
+.tip b{display:block;font-size:13px;margin-bottom:2px}
+.tip .mono{font-family:var(--f-mono);font-size:12px}
+.tip .go{opacity:.75;margin-top:4px}
 
-/* Summary + steps */
-.summary{font-size:16.5px;max-width:78ch;line-height:1.6}
-.summary b{font-weight:600}
-.odds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:640px;margin-top:16px}
-.odd{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
-.odd .lab{font-size:12.5px;color:var(--muted)}
-.odd .num{font-family:var(--f-mono);font-size:22px;font-weight:500;margin-top:2px}
-.odd .num small{font-size:13px;color:var(--muted);font-weight:400}
-ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:s;max-width:900px}
-ol.steps li{counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
-ol.steps li::before{content:counter(s);font-family:var(--f-mono);font-weight:500;color:var(--accent);background:var(--accent-soft);border-radius:999px;width:26px;height:26px;display:grid;place-items:center;font-size:13px}
-ol.steps b{display:block;font-weight:600;margin-bottom:2px}
-ol.steps span{color:var(--muted);font-size:14px}
-.aside{margin-top:12px;color:var(--muted);font-size:14px;max-width:900px;display:grid;gap:6px}
-
-/* Figures */
-figure{margin:0;background:#ffffff;border:1px solid var(--line);border-radius:12px;padding:12px}
-figure img{display:block;width:100%;height:auto}
-.fig-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
-.fig-notes div{font-size:14px;color:var(--muted)}
-.fig-notes b{color:var(--ink);display:block;font-weight:600}
-.method{margin-top:14px;font-size:14px;color:var(--muted);max-width:90ch}
-
-/* Chips */
+/* Chips and tags */
 .chip{display:inline-flex;align-items:center;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;white-space:nowrap;line-height:1.6}
 .st-open{color:var(--open);background:var(--open-soft)}
 .st-rolling{color:var(--rolling);background:var(--rolling-soft)}
@@ -109,7 +92,7 @@ figure img{display:block;width:100%;height:auto}
 .controls input[type="search"]{width:220px;max-width:100%}
 .count{font-size:13px;color:var(--muted);margin-left:auto}
 
-/* Table */
+/* List */
 .ledger-wrap{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow-x:auto}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 thead th{text-align:left;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--soft)}
@@ -128,23 +111,9 @@ td.val{font-family:var(--f-mono);font-size:12.5px;min-width:130px}
 td.val .pays{margin-top:6px;font-family:var(--f-body)}
 td.fit,td.route{min-width:220px;max-width:340px}
 td.route{color:var(--muted)}
-td.fit b{font-weight:600}
-
-/* Watch + notes */
-.watch{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
-.watch div{border-left:2px solid var(--line);padding:4px 0 4px 12px;font-size:13.5px}
-.watch b{display:block;font-weight:600}
-.watch span{color:var(--muted)}
-.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px;font-size:14px;color:var(--muted)}
-.notes b{color:var(--ink)}
 footer{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
 
-@media (max-width:900px){
-  header{grid-template-columns:minmax(0,1fr)}
-  .notes,.fig-notes{grid-template-columns:minmax(0,1fr)}
-}
 @media (max-width:760px){
-  .odds{grid-template-columns:minmax(0,1fr)}
   .ledger-wrap{background:transparent;border:0;overflow:visible}
   table,thead,tbody,tr,td{display:block;width:100%}
   thead{display:none}
@@ -161,72 +130,32 @@ footer{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padd
 <div class="wrap">
 
 <header>
-  <div>
-    <div class="eyebrow">PhD funding, international candidate</div>
-    <h1>Andrei's PhD Funding Options</h1>
-    <p class="lede">Every scholarship, stipend and tuition route we could find that Andrei can apply for, with the topic kept broad (AI, genomics, cancer, eye, skin, neuroscience). Checked against official pages on 2 December 2026.</p>
-  </div>
-  <div class="facts" aria-label="Current offer">
-    <div><span>Offer</span><span>PhD, Faculty of Medicine and Health</span></div>
-    <div><span>Based at</span><span>Centenary Institute</span></div>
-    <div><span>Supervisors</span><span>Dan Hesselson (lead), Yagiz Aksoy</span></div>
-    <div><span>Start on offer</span><span class="mono">1 Mar 2027 (RP2)</span></div>
-    <div><span>International tuition</span><span class="mono">$61,300 a year</span></div>
-    <div><span>Deferral</span><span>Up to 12 months, case by case</span></div>
-    <div><span>Deposit to accept</span><span class="warn mono">$30,650 (90% refundable)</span></div>
-  </div>
+  <div class="eyebrow">University of Sydney, Faculty of Medicine and Health</div>
+  <h1>PhD Funding Options</h1>
+  <p class="lede">Scholarships, stipends and tuition routes open to international PhD candidates in the Faculty of Medicine and Health, plus central and external sources. Click a point or a name to open the official page. Checked 2 December 2026.</p>
 </header>
-
-<section aria-labelledby="sum-h">
-  <div class="section-head"><h2 id="sum-h">In short</h2></div>
-  <p class="summary">The offer comes without funding, so the aim is a <b>full package: a stipend plus international tuition</b>. No single application is a sure thing, so the plan is to apply widely at the same time. Applying broadly adds up, and a stipend funded by supervisors or a partner would help most, because it also opens the door to full tuition.</p>
-  <div class="odds" aria-label="Rough chance of a full package">
-    <div class="odd"><div class="lab">Applications alone, by June 2027</div><div class="num">~42% <small>(~52% by end 2027)</small></div></div>
-    <div class="odd"><div class="lab">Plus a supervisor or partner stipend</div><div class="num">~70% <small>(~75% by end 2027)</small></div></div>
-  </div>
-</section>
-
-<section aria-labelledby="steps-h">
-  <div class="section-head"><h2 id="steps-h">Next steps</h2><p>In order, over the next three weeks.</p></div>
-  <ol class="steps">
-    <li><div><b>Hold off on accepting</b><span>Please do not accept the offer or pay the $30,650 yet. Ask Admissions to defer the start to Research Period 3 (1 July) or 4 (1 October) 2027. RP4 leaves more room for the visa. The deferral request needs to be in by 18 December.</span></div></li>
-    <li><div><b>Resubmit the RTP International application by 18 December</b><span>Attach the PhD offer, full transcripts, and the research-experience form backed by letters from Google and Meta describing the ML research work. A first PhD puts you in the first-priority group.</span></div></li>
-    <li><div><b>Apply for the single-cell data science scholarship</b><span>Open until filled and the closest match to the multiomics proposal. It needs a co-supervisor from the School of Mathematics and Statistics.</span></div></li>
-    <li><div><b>Consider the Engineering route</b><span>A co-supervised PhD in Engineering (Computer Science lead, with Yagiz and Dan) opens several standing scholarships that include tuition. It means a new admission application.</span></div></li>
-    <li><div><b>Get documents ready for the early-2027 rounds</b><span>The Jennifer Foong Scholarship (late January) and the next Faculty of Science ARC round use the same documents.</span></div></li>
-  </ol>
-  <div class="aside">
-    <p>The Penelope Morris Foundation Scholarship closes on 9 December. It is lab research on early-onset colorectal cancer, so a long shot, but quick to try.</p>
-    <p>By the way, a few awards are open only to certain citizens. For example, the American Australian Association fund is for US citizens (applications August to September 2027), if you want to try it. These are marked in the table.</p>
-  </div>
-</section>
 
 <section aria-labelledby="mx-h">
   <div class="section-head">
     <h2 id="mx-h">Priority matrix</h2>
-    <p>Each option placed by when you would hear back and by our rough estimate of the chance. The shaded half can still fund a 2027 start. Numbers match the # tags in the table below.</p>
+    <p>Each option placed by when a decision is expected and a rough estimate of the chance of success. The shaded half can still fund a 2027 start.</p>
   </div>
-  <figure><img src="matrix.png" width="2040" height="1200" alt="Scatter chart of funding options by decision date and estimated chance of success, split into four zones: act now with better odds, act now as long shots, plan for a 2028 start, and only if cheap to apply."></figure>
-  <div class="fig-notes">
-    <div><b>Act now, better odds</b>A supervisor-funded stipend (6), the Centenary and liquid biopsy top-ups (15, 16) once a base stipend exists, and an industry partner (10).</div>
-    <div><b>Act now, long shots</b>RTP Round 2, Engineering, single-cell, ARC Science, Foong and Penelope Morris. Each is unlikely alone, but they are cheap to apply for together and decide by mid-2027.</div>
-    <div><b>Plan for a 2028 start</b>The FMH August scholarships (13), RTP Round 3 (5), and for US citizens the AAA and Fulbright awards (17, 18).</div>
+  <div class="chart-card">
+    <div class="chart-scroll"><svg id="matrix" viewBox="0 0 1000 540" role="img" aria-labelledby="mx-title mx-desc"><title id="mx-title">Priority matrix of PhD funding options</title><desc id="mx-desc">Scatter chart of funding options by expected decision date and estimated chance of success. Each point links to the official page.</desc></svg></div>
+    <div class="legend" aria-hidden="true">
+      <span><svg width="14" height="14"><circle cx="7" cy="7" r="6" fill="var(--s1)"/></svg>Stipend + tuition</span>
+      <span><svg width="14" height="14"><rect x="1" y="1" width="12" height="12" fill="var(--s2)"/></svg>Stipend, tuition via nomination</span>
+      <span><svg width="14" height="14"><path d="M7 1 L13 13 L1 13 Z" fill="var(--s3)"/></svg>Top-up or partial</span>
+      <span><svg width="14" height="14"><rect x="2" y="2" width="10" height="10" fill="none" stroke="var(--muted)" stroke-width="2"/></svg>Hollow: set up by supervisors or partners</span>
+    </div>
+    <div class="tip" id="tip" hidden></div>
   </div>
-</section>
-
-<section aria-labelledby="cv-h">
-  <div class="section-head">
-    <h2 id="cv-h">Chance of a full package over time</h2>
-    <p>The chance that at least one stipend-plus-tuition package comes through by each date, applying to everything on this page.</p>
-  </div>
-  <figure><img src="curve.png" width="2040" height="920" alt="Step chart of the cumulative chance of a full package: competitive applications alone reach about 42 percent by June 2027 and 52 percent by the end of 2027; adding a supervisor or partner stipend reaches about 70 and 75 percent."></figure>
-  <p class="method"><b>How the estimates work.</b> USyd does not publish success rates, so every chance here is our own judgement, based on how each award is assessed. Strong industry ML experience counts in your favour; several panels also weigh publications and honours-equivalent results heavily. Because most panels look at the same record, the applications-only line is capped at 60% rather than treating each application as independent. Supervisor and partner stipends depend on funding rather than panels, so they are counted separately. Use the numbers to rank options, not as forecasts.</p>
 </section>
 
 <section aria-labelledby="ledger-h">
   <div class="section-head">
-    <h2 id="ledger-h">Every source</h2>
-    <p>Only awards open to international candidates. "Tuition via nomination" means the stipend qualifies you to be nominated for the USyd International Tuition Fee Scholarship. Each name links to the official page.</p>
+    <h2 id="ledger-h">All options</h2>
+    <p>"Tuition via nomination" means the stipend qualifies the holder to be nominated for the USyd International Tuition Fee Scholarship. Numbers match the matrix.</p>
   </div>
   <div class="controls">
     <div class="seg" role="group" aria-label="Source" id="cats"></div>
@@ -234,180 +163,177 @@ footer{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padd
       <select id="sort"><option value="date">By deadline</option><option value="cat">By source</option></select>
     </label>
     <label for="tuit"><input type="checkbox" id="tuit"> Covers tuition (directly or via nomination)</label>
-    <input type="search" id="q" placeholder="Search topic, supervisor, faculty" aria-label="Search">
+    <input type="search" id="q" placeholder="Search topic or funder" aria-label="Search">
     <span class="count" id="count"></span>
   </div>
   <div class="ledger-wrap">
     <table>
-      <thead><tr><th>Scholarship</th><th>When</th><th>Value and what it pays</th><th>How it fits</th><th>What it takes</th></tr></thead>
+      <thead><tr><th>Scholarship</th><th>When</th><th>Value and what it pays</th><th>Topic and eligibility</th><th>How to apply</th></tr></thead>
       <tbody id="rows"></tbody>
     </table>
   </div>
 </section>
 
-<section aria-labelledby="watch-h">
-  <div class="section-head">
-    <h2 id="watch-h">Watch list</h2>
-    <p>Project scholarships that ran in 2026 and closed. USyd posts new ones every few weeks, so similar AI and omics projects are likely in 2027.</p>
-  </div>
-  <div class="watch" id="watch"></div>
-</section>
-
-<section aria-labelledby="notes-h">
-  <div class="section-head"><h2 id="notes-h">Things that decide most of these</h2></div>
-  <div class="notes">
-    <p><b>Honours equivalence.</b> Most stipends ask for First Class Honours or equivalent. Send the same evidence each time: transcript, any thesis or research credits, and the Google and Meta letters.</p>
-    <p><b>Switching faculty.</b> Engineering and Science awards need a PhD in that faculty, which is a new admission application with a lead supervisor there.</p>
-    <p><b>FMH August scoring.</b> Publications count 60%, paid work 20% and other outputs 20%, then a 40% supervisor rating. Industry years help; papers that are accepted before August help most.</p>
-    <p><b>Tuition nomination rule.</b> A stipend of at least $27,000 a year, awarded on merit after a competitive process, before more than one research period is used. Health cover (about $4,266 a year) is not included.</p>
-    <p><b>Citizenship.</b> A few awards depend on it: Engineering has one for citizens of the Americas and one for Europe, and the AAA and Fulbright awards are for US citizens.</p>
-    <p><b>Stipend rate.</b> The 2027 RTP stipend is $44,293. Some pages still show older rates ($40,109 to $42,754) and index to the current rate.</p>
-  </div>
-</section>
-
 <footer>
-  Prepared by Yagiz Aksoy, 2 December 2026. Values in AUD unless marked. Estimates are our own judgement, not published success rates. Dates marked "expected" are projected from the 2026 rounds.
+  Prepared by Yagiz Aksoy, December 2026. Values in AUD unless marked. Chances are rough estimates, not published success rates. Dates marked "expected" are projected from the 2026 rounds. Always check the official page before applying.
 </footer>
 
 </div>
 
 <script>
-const TODAY = new Date();
-const CATS = [
-  ["central","USyd central"],["fmh","Medicine & Health"],["eng","Engineering & CS"],["sci","Science & data"],
-  ["inst","Centenary & institutes"],["ext","External"],["team","Supervisor or partner"]
-];
-const CAT_NOTE = {
-  central:"one form, any topic", fmh:"stays on the current FMH offer", eng:"needs an Engineering PhD admission",
-  sci:"Science PhD, or a Maths & Stats co-supervisor", inst:"mostly top-ups on a base stipend", ext:"outside USyd", team:"routes that supervisors or partners set up"
+const U = {
+  rtp:"https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html",
+  tuit:"https://www.sydney.edu.au/scholarships/international/postgraduate-research/faculty/medicine-health.html",
+  tuitPdf:"https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/rtp-scholarships-/tscs---usyd-international-tuition-fee.pdf",
+  fmhList:"https://www.sydney.edu.au/scholarships/international/postgraduate-research/faculty/medicine-health.html"
 };
-const STATUS = { open:["Open now","st-open"], rolling:["Rolling","st-rolling"], round:["Next round","st-round"], later:["After enrolment","st-later"], create:["Set up by supervisors","st-create"] };
+
+/* ---------- Matrix points ---------- */
+// n, label, date of expected decision, chance, coverage (full|nom|top), hollow, label placement [dx, dy, anchor], url, value, note
+const PTS = [
+ [1,"Penelope Morris","2027-01-15",.03,"nom",false,[10,13,"start"],"https://www.sydney.edu.au/scholarships/c/penelope-morris-foundation-scholarship.html","$45,000 p.a.","Closes 9 Dec 2026"],
+ [2,"Supervisor-funded stipend","2027-02-15",.35,"nom",true,[12,4,"start"],U.tuitPdf,"At least $27,000 p.a.","Any time; tuition via nomination"],
+ [3,"Jennifer Foong","2027-03-12",.065,"nom",false,[10,-6,"start"],"https://www.sydney.edu.au/scholarships/c/dr-jennifer-foong-scholarship.html","RTP rate","Expected late Jan to early Feb 2027"],
+ [4,"Centenary Biomedical AI top-up","2027-03-31",.40,"top",false,[12,4,"start"],"https://www.centenary.org.au/student-opportunities/","$20,000 p.a. top-up","Needs a base stipend"],
+ [5,"RTP Round 2","2027-04-20",.12,"full",false,[11,4,"start"],U.rtp,"$44,293 p.a. + tuition + OSHC","Closes 18 Dec 2026"],
+ [6,"Frank and Marion Spence","2027-04-28",.04,"nom",false,[-11,4,"end"],"https://www.sydney.edu.au/scholarships/c/frank-marion-spence-scholarship.html","RTP rate stipend","Via the RTP application"],
+ [7,"Industry-sponsored stipend","2027-05-15",.20,"nom",true,[12,4,"start"],U.tuitPdf,"At least $27,000 p.a.","Any time; tuition via nomination"],
+ [8,"CSIRO Data61","2027-06-20",.05,"nom",false,[10,-9,"start"],"https://csiro.au/en/careers/Scholarships-student-opportunities/Postgraduate-programs-and-Scholarships/Data61-scholarships","$42,000 to $44,000 p.a.","When projects are advertised"],
+ [9,"Snow Vision Accelerator","2027-08-05",.05,"nom",false,[10,17,"start"],"https://www.sydney.edu.au/scholarships/c/snow-vision-accelerator-postgraduate-research-scholarship.html","RTP rate + relocation","2026 window: 29 Jun to 13 Jul"],
+ [10,"CMRI PhD Award","2027-09-10",.06,"nom",false,[10,-11,"start"],"https://www.cmrijeansforgenes.org.au/research/opportunities-for-research-students/cmri-phd-research-award","USyd lists $41,200 p.a.","International: 31 Jul and 31 Oct"],
+ [11,"FMH August scholarships","2027-09-30",.15,"nom",false,[-11,-10,"end"],U.fmhList,"RTP rate, up to 3.5 yrs","Expected 1 to 14 Aug 2027 (ophthalmology, dermatology, cancer, neuroscience, any FMH topic)"],
+ [12,"Drug discovery top-up","2027-11-05",.10,"top",false,[-11,10,"end"],"https://www.sydney.edu.au/scholarships/d/postgraduate-research-supplementary-scholarship-in-data-intensiv.html","$10,000 p.a.","Expected Sep to Oct 2027"],
+ [13,"RTP Round 3","2027-11-20",.12,"full",false,[11,14,"start"],U.rtp,"$44,293 p.a. + tuition + OSHC","Closes 10 Sep 2027"],
+ [14,"AAA (US citizens)","2027-12-01",.15,"top",false,[11,-8,"start"],"https://americanaustralian.org/scholarships/","Up to USD 40,000","1 Aug to 30 Sep 2027"],
+ [15,"Rotary global grant","2028-01-25",.06,"top",false,[-11,14,"end"],"https://www.rotary.org/en/our-programs/scholarships","From about USD 35,000","Set by the local Rotary district"],
+ [16,"Fulbright (US citizens)","2028-03-10",.08,"top",false,[-11,-9,"end"],"https://www.fulbright.org.au/scholarships/fulbright-u-s-postgraduate-scholarship/","Stipend + airfare, up to 8 months","Closes about mid-Oct 2027"]
+];
+const COV = {full:"Stipend + tuition", nom:"Stipend, tuition via nomination", top:"Top-up or partial"};
+
+(function drawMatrix(){
+  const NS = "http://www.w3.org/2000/svg", svg = document.getElementById("matrix");
+  const L=70, R=975, T=30, B=470, X0=new Date("2026-12-01"), X1=new Date("2028-03-31"), Y1=.46;
+  const x = d => L + (new Date(d) - X0)/(X1 - X0)*(R-L);
+  const y = v => B - v/Y1*(B-T);
+  const el = (tag, attrs, parent=svg) => { const e=document.createElementNS(NS,tag); for(const k in attrs) e.setAttribute(k,attrs[k]); parent.appendChild(e); return e; };
+  const split = x("2027-06-01");
+  el("rect",{x:L,y:T,width:split-L,height:B-T,fill:"var(--shade)"});
+  const ax = el("g",{class:"axis"});
+  [0,.1,.2,.3,.4].forEach(v=>{ el("line",{x1:L,x2:R,y1:y(v),y2:y(v),stroke:"var(--grid)","stroke-width":1},ax);
+    const t=el("text",{x:L-10,y:y(v)+4,"text-anchor":"end"},ax); t.textContent=(v*100)+"%"; });
+  [["2026-12-01","Dec 2026"],["2027-03-01","Mar 2027"],["2027-06-01","Jun 2027"],["2027-09-01","Sep 2027"],["2027-12-01","Dec 2027"],["2028-03-01","Mar 2028"]].forEach(([d,l])=>{
+    el("line",{x1:x(d),x2:x(d),y1:B,y2:B+5,stroke:"var(--guide)"},ax);
+    const t=el("text",{x:x(d),y:B+20,"text-anchor":"middle"},ax); t.textContent=l; });
+  el("line",{x1:L,x2:R,y1:B,y2:B,stroke:"var(--guide)"},ax);
+  el("line",{x1:split,x2:split,y1:T,y2:B,stroke:"var(--guide)","stroke-dasharray":"5 4"});
+  el("line",{x1:L,x2:R,y1:y(.15),y2:y(.15),stroke:"var(--guide)","stroke-dasharray":"5 4"});
+  const cap = (tx,ty,txt,anchor,cls="quad") => { const t=el("text",{x:tx,y:ty,"text-anchor":anchor,class:cls}); t.textContent=txt; return t; };
+  cap(split+6, T-8, "Decision in time for a 2027 start", "start", "axis").setAttribute("style","fill:var(--muted);font-size:12px");
+  cap(L+10, T+18, "ACT NOW, BETTER ODDS", "start");
+  cap(R-6, T+18, "PLAN FOR A 2028 START", "end");
+  cap(L+10, y(.15)+18, "ACT NOW, LONG SHOTS", "start");
+  cap(R-6, B-10, "ONLY IF CHEAP TO APPLY", "end");
+  const yl = el("text",{x:18,y:(T+B)/2,"text-anchor":"middle",transform:`rotate(-90 18 ${(T+B)/2})`,class:"axis"}); yl.setAttribute("style","fill:var(--muted);font-size:12.5px"); yl.textContent="Estimated chance of success";
+  const xl = el("text",{x:(L+R)/2,y:B+44,"text-anchor":"middle"}); xl.setAttribute("style","fill:var(--muted);font-size:12.5px"); xl.textContent="When a decision is expected";
+
+  const tip = document.getElementById("tip"), card = svg.closest(".chart-card");
+  const fmt = d => new Date(d).toLocaleDateString("en-AU",{month:"short",year:"numeric"});
+  function show(p, evt){
+    tip.innerHTML = `<b>${p[0]}. ${p[1]}</b>${COV[p[4]]}${p[5]?" (set up by supervisors or partners)":""}<br><span class="mono">${p[8]}</span><br>${p[9]}<br>Decision about ${fmt(p[2])}, estimated chance ${Math.round(p[3]*100)}%<div class="go">Click to open the official page</div>`;
+    tip.hidden = false;
+    const cr = card.getBoundingClientRect();
+    let px, py;
+    if(evt && evt.clientX){ px = evt.clientX - cr.left; py = evt.clientY - cr.top; }
+    else { const r = evt.target.getBoundingClientRect(); px = r.left - cr.left + r.width/2; py = r.top - cr.top; }
+    const tw = tip.offsetWidth, th = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(px + 14, cr.width - tw - 8)) + "px";
+    tip.style.top = Math.max(8, py - th - 12) + "px";
+  }
+  const hide = () => { tip.hidden = true; };
+
+  PTS.forEach(p=>{
+    const [n,label,date,chance,cov,hollow,[dx,dy,anchor],url] = p;
+    const cx = x(date), cy = y(chance), color = cov==="full"?"var(--s1)":cov==="nom"?"var(--s2)":"var(--s3)";
+    const a = el("a",{href:url,target:"_blank",rel:"noopener","aria-label":`${n}. ${label}, ${COV[cov]}, decision about ${fmt(date)}, estimated chance ${Math.round(chance*100)} percent. Opens the official page.`});
+    el("circle",{class:"hit",cx,cy,r:15,fill:"transparent",stroke:"none"},a);
+    const fill = hollow ? "var(--surface)" : color, sw = hollow ? 2.5 : 1.5;
+    if(cov==="full") el("circle",{class:"mark",cx,cy,r:7.5,fill,stroke:hollow?color:"var(--surface)","stroke-width":sw},a);
+    else if(cov==="nom") el("rect",{class:"mark",x:cx-7,y:cy-7,width:14,height:14,fill,stroke:hollow?color:"var(--surface)","stroke-width":sw},a);
+    else el("path",{class:"mark",d:`M${cx} ${cy-8.5} L${cx+8.5} ${cy+6.5} L${cx-8.5} ${cy+6.5} Z`,fill,stroke:hollow?color:"var(--surface)","stroke-width":sw},a);
+    const t = el("text",{x:cx+dx,y:cy+dy,"text-anchor":anchor,class:"pt-label"},a);
+    const s1 = document.createElementNS(NS,"tspan"); s1.setAttribute("class","n"); s1.textContent = n+"  "; t.appendChild(s1);
+    const s2 = document.createElementNS(NS,"tspan"); s2.textContent = label; t.appendChild(s2);
+    a.addEventListener("mouseenter", e=>show(p,e)); a.addEventListener("mousemove", e=>show(p,e));
+    a.addEventListener("mouseleave", hide); a.addEventListener("focus", e=>show(p,e)); a.addEventListener("blur", hide);
+  });
+})();
+
+/* ---------- List ---------- */
+const CATS = [["central","USyd central"],["fmh","Medicine & Health"],["inst","Institutes"],["ext","External"],["team","Supervisor or partner"]];
+const CAT_NOTE = {central:"one application, any topic", fmh:"Faculty of Medicine and Health", inst:"institute awards and top-ups", ext:"outside USyd", team:"routes that supervisors or partners set up"};
+const STATUS = {open:["Open now","st-open"],rolling:["Rolling","st-rolling"],round:["Next round","st-round"],later:["After enrolment","st-later"],create:["Set up by supervisors","st-create"]};
 const PAY = {S:["Stipend",false],T:["Tuition",true],O:["OSHC",false],N:["Tuition via nomination",true],U:["Top-up",false],TO:["Tuition only",true],F:["Partial",false]};
-const PDF_ENG = "https://www.sydney.edu.au/content/dam/corporate/documents/faculty-of-engineering-and-information-technologies/study/postgraduate-research/aug---faculty-of-engineering-phd_mphil-scholarship-opportunities-2026.pdf.coredownload.inline.pdf";
 
 const DATA = [
- {r:9,n:"Penelope Morris Foundation Scholarship",by:"USyd FMH, Penelope Morris Foundation",cat:"fmh",st:"open",d:"2026-12-09",when:"Closes 9 Dec 2026",val:"$45,000 p.a., up to 3.5 yrs",pay:["S","N"],
-  fit:"Lab research into the causes of <b>early-onset colorectal cancer</b>. A long shot for a computational candidate.",
-  route:"Supervisor nominates; Formstack SC6029 with cover letter and two academic referees. Confirm international eligibility first.",flags:["Confirm int'l"],url:"https://www.sydney.edu.au/scholarships/c/penelope-morris-foundation-scholarship.html"},
- {r:1,n:"RTP International Stipend + Fee Offset (with USYDIS)",by:"Australian Government via USyd",cat:"central",st:"open",d:"2026-12-18",when:"Round 2 closes 18 Dec 2026",sub:"Starts RP3 (1 Jul) or RP4 (1 Oct) 2027. Round 3: 10 Sep 2027",val:"$44,293 p.a. + full tuition + OSHC",pay:["S","T","O"],
-  fit:"Any topic. A PhD (not MPhil) offer puts you in the first-priority group. The same form also assesses the USyd International Stipend Scholarship.",
-  route:"<b>Defer admission to RP3 or RP4 2027 by 18 Dec</b>, then resubmit with the PhD offer, transcripts and the research-experience form backed by employer letters.",flags:[],url:"https://www.sydney.edu.au/scholarships/australian-government-research-training-program/rtp-international.html"},
- {r:1,n:"Frank and Marion Spence Scholarship",by:"USyd bequest (FMH)",cat:"fmh",st:"open",d:"2026-12-18",when:"With the RTP form, 18 Dec 2026",val:"RTP rate stipend, up to 3.5 yrs",pay:["S"],
-  fit:"Research in <b>cancer</b> (or paediatric cardiology). Frame the RTP application as cancer research, for example liquid biopsy or melanoma risk.",
-  route:"No separate form: applicants are drawn from the RTP pool. Fees are not covered by this award itself.",flags:["Confirm int'l"],url:"https://www.sydney.edu.au/scholarships/c/frank-marion-spence-scholarship.html"},
- {r:7,n:"Research Scholarship in Biomedical Data Science for Single Cell",by:"USyd School of Mathematics and Statistics",cat:"sci",st:"rolling",d:"2026-12-03",when:"Open until filled",sub:"Outcome 3 to 4 weeks after applying",val:"RTP rate (listed $40,109), up to 3.5 yrs",pay:["S","N"],
-  fit:"Statistical and ML methods for <b>single-cell multi-omics and spatial omics</b>. The closest match to the multiomics proposal.",
-  route:"PhD at USyd (FMH works) with at least one Maths and Stats supervisor. Apply online; check international eligibility with the school.",flags:["Confirm int'l"],url:"https://sydney.edu.au/scholarships/d/research-scholarship-in-biomedical-data-science-for-single-cell-.html"},
- {r:2,n:"Faculty of Engineering Research Scholarship for the Americas",by:"USyd Faculty of Engineering",cat:"eng",st:"rolling",d:"2026-12-04",when:"Ongoing",val:"RTP rate + full tuition + SSAF",pay:["S","T"],
-  fit:"Any engineering or computer science topic: clinical AI, multiomics ML or general AI.",
-  route:"Citizens of North or South American countries. Full-time Engineering PhD, First Class Honours or equivalent. Considered on admission; email engineering.hdr@sydney.edu.au.",flags:["Citizens of the Americas","Engineering PhD"],url:"https://www.sydney.edu.au/scholarships/b/faculty-of-engineering-research-scholarship-for-americas.html"},
- {r:2,n:"Faculty of Engineering Research Scholarship for Europe",by:"USyd Faculty of Engineering",cat:"eng",st:"rolling",d:"2026-12-04",when:"Ongoing",val:"RTP rate + full tuition + SSAF",pay:["S","T"],
-  fit:"The same award for European citizens. Any engineering or computer science topic.",
-  route:"Citizens of European countries. Considered on admission; email engineering.hdr@sydney.edu.au.",flags:["Citizens of Europe","Engineering PhD"],url:"https://www.sydney.edu.au/scholarships/b/faculty-of-engineering-research-scholarship-for-europe.html"},
- {r:2,n:"JD Technology Research Scholarship in Artificial Intelligence",by:"USyd Computer Science with JD Technology",cat:"eng",st:"rolling",d:"2026-12-05",when:"Ongoing until filled",sub:"Outcome 4 to 8 weeks",val:"RTP rate + $2,500 p.a. travel + tuition",pay:["S","T"],
-  fit:"Fundamental <b>AI research</b> co-supervised with JD Technology scientists.",
-  route:"Engineering PhD, Honours 1 or 2A or equivalent, affiliate with the Sydney AI Centre. Online form.",flags:["Engineering PhD"],url:"https://www.sydney.edu.au/scholarships/b/the-jd-technology-research-scholarship-in-artificial-intelligenc.html"},
- {r:3,n:"Dr Jinglei Lv AI and brain health projects",by:"USyd School of Biomedical Engineering",cat:"eng",st:"rolling",d:"2026-12-06",when:"Listed Aug 2026, until filled",val:"RTP rate, 3.5 yrs + tuition",pay:["S","T"],
-  fit:"<b>AI for neuroscience and brain health</b> (LLMs, foundation models) and personalised therapy in Alzheimer's (neuroimaging ML).",
-  route:"Email Dr Lv a detailed CV and transcripts.",flags:["Engineering PhD"],url:PDF_ENG},
- {r:2,n:"Faculty of Engineering Research Scholarship",by:"USyd Faculty of Engineering",cat:"eng",st:"rolling",d:"2026-12-07",when:"Ongoing, subject to funds",val:"RTP rate + tuition + SSAF (international)",pay:["S","T"],
-  fit:"Any engineering or CS topic.",route:"Considered with an Engineering PhD admission.",flags:["Engineering PhD"],url:"https://www.sydney.edu.au/scholarships/b/faculty-of-engineering-research-scholarship.html"},
- {r:2,n:"Faculty of Engineering Research Support Scholarship",by:"USyd Faculty of Engineering",cat:"eng",st:"rolling",d:"2026-12-07",when:"Ongoing",val:"RTP rate + tuition + SSAF (international)",pay:["S","T"],
-  fit:"Any topic, tied to a supervisor's grant.",route:"Considered with admission; includes helping with the supervisor's grant resubmission.",flags:["Engineering PhD"],url:"https://www.sydney.edu.au/scholarships/b/faculty-of-engineering-research-support-scholarship.html"},
- {r:2,n:"Faculty of Engineering Research Stipend Scholarship",by:"USyd Faculty of Engineering",cat:"eng",st:"rolling",d:"2026-12-07",when:"Ongoing",val:"RTP rate + SSAF",pay:["S"],
-  fit:"Any topic. Pairs with the Engineering tuition fee scholarship.",route:"Considered with an Engineering PhD admission.",flags:["Engineering PhD"],url:"https://www.sydney.edu.au/scholarships/b/research-stipend-scholarship.html"},
- {n:"Faculty of Engineering International Tuition Fee Research Scholarship",by:"USyd Faculty of Engineering",cat:"eng",st:"rolling",d:"2026-12-07",when:"Ongoing",val:"Tuition + SSAF, up to 12 research periods",pay:["TO"],
-  fit:"Any topic. Covers fees once a stipend is in place from a sponsor or USyd.",route:"International, applied for RTP. Email engineering.hdr@sydney.edu.au.",flags:["Engineering PhD"],url:"https://www.sydney.edu.au/scholarships/b/faculty-of-engineering-international-tuition-fee-research-schola.html"},
- {r:2,n:"OPPO Postgraduate Research Award in Computational Science",by:"USyd Computer Science with OPPO",cat:"eng",st:"rolling",d:"2026-12-08",when:"Ongoing",val:"RTP rate stipend + SSAF",pay:["S"],
-  fit:"<b>Machine learning</b> research led by Dr Tongliang Liu (Sydney AI Centre).",route:"Online form. Pairs with the Engineering tuition fee scholarship.",flags:["Engineering PhD"],url:"https://www.sydney.edu.au/scholarships/b/oppo-postgraduate-research-award-in-computational-science.html"},
- {r:2,n:"Flash Hero Scholarship",by:"USyd Electrical and Computer Engineering",cat:"eng",st:"rolling",d:"2026-12-08",when:"Dates TBC, subject to funds",val:"RTP rate + tuition + SSAF",pay:["S","T"],
-  fit:"<b>AI and distributed systems</b>. Federated learning builds on the PPFL review.",route:"Engineering PhD in ECE; considered automatically.",flags:["Engineering PhD"],url:"https://www.sydney.edu.au/scholarships/b/flash-hero-scholarship.html"},
- {r:2,n:"Vonwiller Foundation Postgraduate Research Scholarship",by:"USyd Digital Sciences Initiative",cat:"eng",st:"rolling",d:"2026-12-09",when:"Dates TBC",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
-  fit:"Detecting and preventing progression of <b>coronary artery disease</b>; looks for CS, data science or ML graduates.",route:"Engineering PhD, online form. Check it is taking applications.",flags:["Engineering PhD"],url:"https://www.sydney.edu.au/scholarships/b/vonwiller-foundation-postgraduate-research-scholarship.html"},
- {r:3,n:"Prof Philip Leong ML projects",by:"USyd Electrical and Computer Engineering",cat:"eng",st:"rolling",d:"2026-12-10",when:"Listed Aug 2026, until filled",val:"RTP rate, 3.5 yrs + tuition",pay:["S","T"],
-  fit:"Radio-frequency machine learning, and training deep networks on edge FPGAs.",route:"Email Prof Leong a CV, transcript and motivation statement.",flags:["Engineering PhD"],url:PDF_ENG},
- {r:3,n:"A/Prof Craig Jin, AR for the visually impaired",by:"USyd CARLab, Electrical and Computer Engineering",cat:"eng",st:"rolling",d:"2026-12-10",when:"Listed Aug 2026, until filled",val:"Fully funded: stipend + tuition, 3 yrs (+0.5)",pay:["S","T"],
-  fit:"Augmented reality and machine perception for people with low vision.",route:"International applicants welcome. Email A/Prof Jin.",flags:["Engineering PhD"],url:PDF_ENG},
- {r:3,n:"A/Prof Chang Xu, deep learning for game character design",by:"USyd Computer Science with Arit Games",cat:"eng",st:"rolling",d:"2026-12-10",when:"Listed Aug 2026, until filled",val:"RTP rate, 3.5 yrs + tuition",pay:["S","T"],
-  fit:"Pure AI and computer vision (generative models). Not health, but fully funded.",route:"Email c.xu@sydney.edu.au with CV and transcripts.",flags:["Engineering PhD"],url:PDF_ENG},
- {r:3,n:"Prof Qing Li AI-enhanced biomedical design projects",by:"USyd Aerospace, Mechanical and Mechatronic Eng.",cat:"eng",st:"rolling",d:"2026-12-11",when:"Listed Aug 2026",val:"Fully funded or top-up",pay:["S","N"],
-  fit:"AI-enhanced design of prostheses, tissue scaffolds and stents.",route:"International applicants qualify if ranked for a Faculty tuition scholarship. Contact Prof Li.",flags:["Engineering PhD"],url:PDF_ENG},
- {r:4,n:"ARC Postgraduate Research Scholarship (Faculty of Science)",by:"USyd Science, ARC-funded projects",cat:"sci",st:"round",d:"2027-02-15",when:"Rounds May, Aug, Sep, Nov 2026",sub:"Last closed 25 Nov 2026; next expected early 2027",val:"$44,293 p.a. + tuition (international)",pay:["S","T"],
-  fit:"Project-based. November 2026 projects included <b>statistical methods for spatial omics</b> (Shila Ghazanfar, Ellis Patrick) and statistics for complex data.",
-  route:"Contact those supervisors in case a place is still open, and watch the next round. Science PhD.",flags:["Science PhD"],url:"https://www.sydney.edu.au/scholarships/d/arc-postgraduate-research-scholarship.html"},
- {r:1,n:"Faculty of Science Research Stipend Scholarship",by:"USyd Faculty of Science",cat:"sci",st:"open",d:"2026-12-18",when:"Via RTP form, 18 Dec 2026",val:"RTP rate + SSAF + OSHC (international)",pay:["S","O","N"],
-  fit:"Any Science topic, for example statistics and ML, or bioinformatics.",route:"Needs a Science PhD admission; assessed from the RTP application.",flags:["Science PhD"],url:"https://www.sydney.edu.au/scholarships/d/faculty-of-science-research-stipend-scholarship.html"},
- {n:"Faculty of Science Research Tuition Fee Scholarship",by:"USyd Faculty of Science",cat:"sci",st:"rolling",d:"2026-12-12",when:"Automatic",val:"Full tuition, up to 12 research periods",pay:["TO"],
-  fit:"Any Science topic.",route:"International, holding a merit stipend of at least $20,000 a year. No form.",flags:["Science PhD"],url:"https://www.sydney.edu.au/scholarships/d/faculty-of-science-research-tuition-fee-scholarship.html"},
- {r:1,n:"Postgraduate Research Scholarship in Mathematics and Statistics",by:"USyd School of Mathematics and Statistics",cat:"sci",st:"open",d:"2026-12-18",when:"Via RTP form",val:"RTP rate + SSAF, up to 3.5 yrs",pay:["S","N"],
-  fit:"Pure or applied <b>statistics</b>, which covers statistical ML and omics methods.",route:"PhD in Maths and Stats; assessed through the RTP application.",flags:["Science PhD"],url:"https://www.sydney.edu.au/scholarships/d/postgraduate-research-scholarship-in-mathematics-and-statistics.html"},
- {r:8,n:"Dr Jennifer Foong Scholarship for Biomedical Research",by:"USyd FMH with Engineering",cat:"fmh",st:"round",d:"2027-01-21",when:"Expected late Jan to early Feb 2027",sub:"2026 round: 21 Jan to 6 Feb",val:"RTP rate, up to 14 research periods",pay:["S","N"],
-  fit:"<b>Biomedical research</b>, especially biomedical engineering and technology. Clinical AI tools count.",route:"Any USyd PhD, including the FMH offer. Needs demonstrated biomedical research experience. Online form.",flags:["Confirm int'l"],url:"https://www.sydney.edu.au/scholarships/c/dr-jennifer-foong-scholarship.html"},
- {r:13,n:"Florence and Stanley Sullivan (Ophthalmic) Scholarship",by:"USyd bequest (FMH)",cat:"fmh",st:"round",d:"2027-08-01",when:"Expected 1 to 14 Aug 2027",sub:"Funds a start by early 2028",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
-  fit:"Research in <b>ophthalmology</b>. The AMD multiomics thesis fits as written.",route:"FMH August form plus PDF.",flags:[],url:"https://www.sydney.edu.au/scholarships/c/florence-and-stanley-sullivan-scholarship.html"},
- {r:13,n:"Walter Eberhard Schroeder Dermatology Research Scholarship",by:"USyd bequest (FMH)",cat:"fmh",st:"round",d:"2027-08-01",when:"Expected 1 to 14 Aug 2027",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
-  fit:"Research in <b>dermatology</b>, for example AI for skin cancer.",route:"FMH August form plus PDF.",flags:[],url:"https://www.sydney.edu.au/scholarships/c/walter-eberhard-schroeder-dermatology-scholarship.html"},
- {r:13,n:"Muriel and Walter Lumley Research Scholarship",by:"USyd bequest (FMH)",cat:"fmh",st:"round",d:"2027-08-01",when:"Expected 1 to 14 Aug 2027",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
-  fit:"<b>Any FMH topic</b>; preference for financial need and gynaecology.",route:"FMH August form plus PDF. International recipients may be nominated for tuition.",flags:[],url:"https://www.sydney.edu.au/scholarships/c/muriel-walter-lumley-scholarship.html"},
- {r:13,n:"Elvita Eveline Clough Cancer Research Scholarship",by:"USyd bequest (FMH)",cat:"fmh",st:"round",d:"2027-08-01",when:"Expected 1 to 14 Aug 2027",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
-  fit:"Prevention, early detection or treatment of <b>breast cancer</b>. Screening AI fits.",route:"FMH August form plus PDF.",flags:[],url:"https://www.sydney.edu.au/scholarships/c/elvita-eveline-clough-cancer-research-scholarship.html"},
- {r:13,n:"Christine Maple-Brown Colorectal Cancer Research Scholarship",by:"USyd bequest (FMH)",cat:"fmh",st:"round",d:"2027-08-01",when:"Expected 1 to 14 Aug 2027",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
-  fit:"Research in <b>colorectal cancer</b>. A stretch, but possible with a CRC risk-prediction angle.",route:"FMH August form plus PDF.",flags:["Confirm int'l"],url:"https://www.sydney.edu.au/scholarships/c/christine-maple-brown-scholarship.html"},
- {r:13,n:"Neuroscience scholarships (Churm; R A Money)",by:"USyd bequests (FMH)",cat:"fmh",st:"round",d:"2027-08-01",when:"Expected 1 to 14 Aug 2027",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
-  fit:"<b>Neuroscience</b> research (Churm prefers familial MND).",route:"FMH August form plus PDF.",flags:["Confirm int'l"],url:"https://www.sydney.edu.au/scholarships/c/pamela-jeanne-elizabeth-churm-scholarship.html"},
- {r:12,n:"Snow Vision Accelerator Postgraduate Research Scholarship",by:"USyd with Snow Medical",cat:"fmh",st:"round",d:"2027-06-29",when:"2026 window: 29 Jun to 13 Jul",sub:"Funding runs to 31 Aug 2030",val:"RTP rate + up to $2,000 relocation",pay:["S","N"],
-  fit:"<b>Glaucoma</b> and optic nerve diseases \"or related fields\".",route:"FMH or Science PhD; cover letter, CV, two academic referees.",flags:["Confirm int'l"],url:"https://www.sydney.edu.au/scholarships/c/snow-vision-accelerator-postgraduate-research-scholarship.html"},
- {r:14,n:"CMRI PhD Research Award",by:"Children's Medical Research Institute (Westmead)",cat:"inst",st:"round",d:"2027-07-31",when:"International: 31 Jul and 31 Oct",sub:"31 Jul for a March start, 31 Oct for a July start",val:"USyd lists $41,200 p.a., up to 4 yrs",pay:["S"],
-  fit:"Genome biology and large-scale proteomics; ML on proteomics is a credible angle.",route:"Needs a CMRI team leader as supervisor. Confirm the current value with CMRI.",flags:[],url:"https://www.cmrijeansforgenes.org.au/research/opportunities-for-research-students/cmri-phd-research-award"},
- {r:15,n:"Centenary Biomedical AI PhD Award",by:"Centenary Institute",cat:"inst",st:"rolling",d:"2026-12-13",when:"Any time",val:"$20,000 p.a. top-up, up to 3 yrs",pay:["U"],
-  fit:"Computational projects in <b>cancer or cardiovascular disease</b>.",route:"Needs an RTP or equivalent base stipend. Email biomedicalAI@centenary.org.au.",flags:[],url:"https://www.centenary.org.au/student-opportunities/"},
- {r:16,n:"Liquid biopsy program PhD top-up",by:"Cancer Institute NSW translational program (Prof Anthony Gill)",cat:"inst",st:"rolling",d:"2026-12-14",when:"Program funded in 2026",val:"Top-up on a base stipend",pay:["U"],
-  fit:"ML for ctDNA and <b>fragmentomics</b> in the statewide liquid biopsy program.",route:"Ask Prof Gill whether a place and top-up are available. Needs a base stipend.",flags:[],url:"https://kollinginstitute.org.au/news/funds-to-deliver-game-changing-approach-to-cancer-screening-and-treatment/"},
- {n:"Data Intensive Drug Discovery Supplementary Scholarship",by:"USyd Precision Data Science Centre and Drug Discovery Initiative",cat:"inst",st:"round",d:"2027-09-14",when:"Expected Sep to Oct 2027",sub:"2026 window: 14 Sep to 31 Oct",val:"$10,000 p.a., up to 4 research periods",pay:["U"],
-  fit:"Data challenges in drug discovery.",route:"Member of SPDS or DDI; holds a USyd base stipend.",flags:[],url:"https://www.sydney.edu.au/scholarships/d/postgraduate-research-supplementary-scholarship-in-data-intensiv.html"},
- {n:"Epoch Capital Top-up PhD Scholarship",by:"USyd School of Mathematics and Statistics",cat:"sci",st:"round",d:"2026-12-10",when:"2025 window: 10 Dec to 9 Jan",sub:"May reopen this month",val:"$20,000 top-up, 1 yr",pay:["U"],
-  fit:"Mathematical sciences, preference for optimisation.",route:"Maths and Stats PhD with a base stipend; supervisor nominates.",flags:["Science PhD"],url:"https://www.sydney.edu.au/scholarships/d/epoch-capital-top-up-phd-scholarship.html"},
- {r:11,n:"CSIRO Data61 PhD Scholarship",by:"CSIRO",cat:"ext",st:"rolling",d:"2026-12-15",when:"When projects are advertised",val:"$42,000 (yrs 1-2), $44,000 (yr 3+), + $5,000",pay:["S","N"],
-  fit:"Data science and AI projects co-supervised by Data61.",route:"International students in Australia, or overseas with a student visa. Apply only through CSIRO's careers portal.",flags:[],url:"https://csiro.au/en/careers/Scholarships-student-opportunities/Postgraduate-programs-and-Scholarships/Data61-scholarships"},
- {r:17,n:"American Australian Association Graduate Education Fund",by:"American Australian Association",cat:"ext",st:"round",d:"2027-08-01",when:"1 Aug to 30 Sep 2027",val:"Up to USD 40,000",pay:["F"],
-  fit:"Any field; PhD study in Australia by Americans.",route:"For US citizens. Can sit alongside a USyd scholarship.",flags:["US citizens"],url:"https://americanaustralian.org/scholarships/"},
- {r:18,n:"Fulbright U.S. Postgraduate Scholarship (Australia)",by:"Fulbright Australia",cat:"ext",st:"round",d:"2027-10-15",when:"2028 cycle: opens ~Apr, closes ~mid-Oct 2027",val:"Monthly stipend + airfare (up to A$4,000), up to 8 months",pay:["F"],
-  fit:"Any field. Partial support for the first months.",route:"For US citizens living in the US who have not started the research. Only useful for a 2028 start.",flags:["US citizens"],url:"https://www.fulbright.org.au/scholarships/fulbright-u-s-postgraduate-scholarship/"},
- {r:19,n:"Rotary Foundation Global Grant Scholarship",by:"Rotary International",cat:"ext",st:"round",d:"2027-10-01",when:"Set by the local Rotary district",sub:"Districts often close around October",val:"Global grants from about USD 35,000; 1 to 4 yrs",pay:["F"],
-  fit:"Graduate study abroad in a Rotary area of focus; disease prevention and treatment covers clinical AI.",route:"Apply through a Rotary club in your home district. Realistic for a 2028 start.",flags:[],url:"https://www.rotary.org/en/our-programs/scholarships"},
- {n:"NVIDIA Graduate Fellowship",by:"NVIDIA",cat:"ext",st:"later",d:"2027-09-30",when:"About 30 Sep to 30 Oct each year",val:"Up to USD 60,000 (stipend, tuition, fees)",pay:["S","T"],
-  fit:"Topics include <b>healthcare, medical and life sciences</b>.",route:"After the first PhD year; includes a summer internship at NVIDIA.",flags:["After year 1"],url:"https://research.nvidia.com/graduate-fellowships"},
- {n:"Google PhD Fellowship (Australia and NZ)",by:"Google",cat:"ext",st:"later",d:"2028-03-05",when:"About Mar to Apr each year",val:"A$20,000, one year",pay:["U"],
-  fit:"Health research and ML foundations, including federated learning.",route:"First or second-year PhD, nominated by USyd. Check eligibility for former Google staff.",flags:["After enrolment"],url:"https://research.google/programs-and-events/phd-fellowship/"},
+ {r:"5, 13",n:"RTP International Stipend + Fee Offset (with USYDIS)",by:"Australian Government via USyd",cat:"central",st:"open",d:"2026-12-18",when:"Round 2 closes 18 Dec 2026",sub:"Starts RP3 (1 Jul) or RP4 (1 Oct) 2027. Round 3: 10 Sep 2027",val:"$44,293 p.a. + full tuition + OSHC",pay:["S","T","O"],
+  fit:"Any topic. Applicants for a first PhD are the first priority. The same application also assesses the USyd International Stipend Scholarship.",route:"One central application. Admission must be for, or deferred to, a matching research period by the round deadline.",flags:[],url:U.rtp},
  {n:"USyd International Tuition Fee Scholarship (by nomination)",by:"USyd, on Associate Dean (Research Education) recommendation",cat:"central",st:"create",d:"2026-12-16",when:"Before the 2nd research period",val:"100% tuition, up to 14 research periods (no OSHC)",pay:["TO"],
-  fit:"Any topic. Turns any qualifying stipend into a full package.",route:"A stipend of at least $27,000 a year, awarded on merit after a competitive process.",flags:[],url:"https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/rtp-scholarships-/tscs---usyd-international-tuition-fee.pdf"},
- {r:6,n:"Supervisor-funded project scholarship",by:"Supervisors' grants, via the USyd Scholarships Office",cat:"team",st:"create",d:"2026-12-16",when:"Any time; advert runs about 2 weeks",val:"At least $27,000 p.a.",pay:["S","N"],
-  fit:"Written around the project (AMD multiomics, oculomics or liquid biopsy ML).",route:"Set up as a \"Postgraduate Research Scholarship in ...\", awarded competitively, then the tuition nomination. Depends on funding being available.",flags:[],url:"https://www.sydney.edu.au/scholarships/international/postgraduate-research/faculty/medicine-health.html"},
- {r:10,n:"Industry-sponsored stipend",by:"An industry partner",cat:"team",st:"create",d:"2026-12-16",when:"Any time",val:"At least $27,000 p.a.",pay:["S","N"],
-  fit:"For example eye AI with an industry partner (oculomics or AMD risk).",route:"Same competitive selection and tuition nomination path.",flags:[],url:"https://www.sydney.edu.au/content/dam/corporate/documents/scholarships/rtp-scholarships-/tscs---usyd-international-tuition-fee.pdf"}
-];
-
-const WATCH = [
- ["Mathematics Foundation for AI","Foundation models and LLM theory (Prof Yiming Ying). $42,754; ran 6 to 17 Jul 2026."],
- ["Non-human Bioinformatics","AI for genome assembly and peptide discovery. $46,000; ran 30 Jul to 12 Aug 2026."],
- ["AI-based Patient-Facing Q&A Systems","International students only. $42,754; ran 25 May to 8 Jun 2026."],
- ["Variants in the Genome of Meniere Disease","Common and rare variant interactions (genomics). $42,000; ran 2 to 21 Apr 2026."],
- ["Ho Kong Fung Ling Scholarship","Charles Perkins Centre based, domestic or international. $40,000; paused until further notice."]
+  fit:"Any topic. For holders of a stipend of at least $27,000 a year awarded on merit after a competitive process.",route:"Nominated by the faculty once a qualifying stipend is in place.",flags:[],url:U.tuitPdf},
+ {r:1,n:"Penelope Morris Foundation Scholarship",by:"USyd FMH, Penelope Morris Foundation",cat:"fmh",st:"open",d:"2026-12-09",when:"Closes 9 Dec 2026",val:"$45,000 p.a., up to 3.5 yrs",pay:["S","N"],
+  fit:"Laboratory research into the biological causes of early-onset colorectal cancer.",route:"Supervisor nomination; online form with cover letter and two academic referees.",flags:["Confirm int'l"],url:"https://www.sydney.edu.au/scholarships/c/penelope-morris-foundation-scholarship.html"},
+ {r:6,n:"Frank and Marion Spence Scholarship",by:"USyd bequest (FMH)",cat:"fmh",st:"open",d:"2026-12-18",when:"With the RTP application, 18 Dec 2026",val:"RTP rate stipend, up to 3.5 yrs",pay:["S"],
+  fit:"Research in cancer or paediatric cardiology.",route:"No separate form; selected from RTP applicants. Fees not covered by this award itself.",flags:["Confirm int'l"],url:"https://www.sydney.edu.au/scholarships/c/frank-marion-spence-scholarship.html"},
+ {r:3,n:"Dr Jennifer Foong Scholarship for Biomedical Research",by:"USyd FMH with Engineering",cat:"fmh",st:"round",d:"2027-01-21",when:"Expected late Jan to early Feb 2027",sub:"2026 round: 21 Jan to 6 Feb",val:"RTP rate, up to 14 research periods",pay:["S","N"],
+  fit:"Biomedical research, especially biomedical engineering and technology. Any USyd PhD.",route:"Online form. Needs demonstrated biomedical research experience.",flags:["Confirm int'l"],url:"https://www.sydney.edu.au/scholarships/c/dr-jennifer-foong-scholarship.html"},
+ {r:9,n:"Snow Vision Accelerator Postgraduate Research Scholarship",by:"USyd with Snow Medical",cat:"fmh",st:"round",d:"2027-06-29",when:"2026 window: 29 Jun to 13 Jul",sub:"Funding runs to 31 Aug 2030",val:"RTP rate + up to $2,000 relocation",pay:["S","N"],
+  fit:"Glaucoma and optic nerve diseases or related fields. FMH or Science PhD.",route:"Online form, cover letter, CV, two academic referees.",flags:["Confirm int'l"],url:"https://www.sydney.edu.au/scholarships/c/snow-vision-accelerator-postgraduate-research-scholarship.html"},
+ {r:11,n:"Florence and Stanley Sullivan (Ophthalmic) Scholarship",by:"USyd bequest (FMH)",cat:"fmh",st:"round",d:"2027-08-01",when:"Expected 1 to 14 Aug 2027",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
+  fit:"Research in ophthalmology.",route:"FMH August application form.",flags:[],url:"https://www.sydney.edu.au/scholarships/c/florence-and-stanley-sullivan-scholarship.html"},
+ {r:11,n:"Walter Eberhard Schroeder Dermatology Research Scholarship",by:"USyd bequest (FMH)",cat:"fmh",st:"round",d:"2027-08-01",when:"Expected 1 to 14 Aug 2027",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
+  fit:"Research in dermatology.",route:"FMH August application form.",flags:[],url:"https://www.sydney.edu.au/scholarships/c/walter-eberhard-schroeder-dermatology-scholarship.html"},
+ {r:11,n:"Muriel and Walter Lumley Research Scholarship",by:"USyd bequest (FMH)",cat:"fmh",st:"round",d:"2027-08-01",when:"Expected 1 to 14 Aug 2027",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
+  fit:"Any FMH topic; preference for financial need and gynaecology.",route:"FMH August application form. International recipients may be nominated for tuition.",flags:[],url:"https://www.sydney.edu.au/scholarships/c/muriel-walter-lumley-scholarship.html"},
+ {r:11,n:"Elvita Eveline Clough Cancer Research Scholarship",by:"USyd bequest (FMH)",cat:"fmh",st:"round",d:"2027-08-01",when:"Expected 1 to 14 Aug 2027",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
+  fit:"Prevention, early detection or treatment of breast cancer.",route:"FMH August application form.",flags:[],url:"https://www.sydney.edu.au/scholarships/c/elvita-eveline-clough-cancer-research-scholarship.html"},
+ {r:11,n:"Christine Maple-Brown Colorectal Cancer Research Scholarship",by:"USyd bequest (FMH)",cat:"fmh",st:"round",d:"2027-08-01",when:"Expected 1 to 14 Aug 2027",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
+  fit:"Research in colorectal cancer.",route:"FMH August application form.",flags:["Confirm int'l"],url:"https://www.sydney.edu.au/scholarships/c/christine-maple-brown-scholarship.html"},
+ {r:11,n:"Neuroscience scholarships (Churm; R A Money)",by:"USyd bequests (FMH)",cat:"fmh",st:"round",d:"2027-08-01",when:"Expected 1 to 14 Aug 2027",val:"RTP rate, up to 3.5 yrs",pay:["S","N"],
+  fit:"Neuroscience research (Churm prefers familial MND).",route:"FMH August application form.",flags:["Confirm int'l"],url:"https://www.sydney.edu.au/scholarships/c/pamela-jeanne-elizabeth-churm-scholarship.html"},
+ {r:4,n:"Centenary Biomedical AI PhD Award",by:"Centenary Institute",cat:"inst",st:"rolling",d:"2026-12-13",when:"Any time",val:"$20,000 p.a. top-up, up to 3 yrs",pay:["U"],
+  fit:"Computational projects in cancer or cardiovascular disease. Requires an RTP or equivalent stipend.",route:"Email biomedicalAI@centenary.org.au.",flags:[],url:"https://www.centenary.org.au/student-opportunities/"},
+ {r:10,n:"CMRI PhD Research Award",by:"Children's Medical Research Institute (Westmead)",cat:"inst",st:"round",d:"2027-07-31",when:"International: 31 Jul and 31 Oct",sub:"31 Jul for a March start, 31 Oct for a July start",val:"USyd lists $41,200 p.a., up to 4 yrs",pay:["S"],
+  fit:"Research at CMRI, including genome biology and proteomics, with a CMRI team leader as supervisor.",route:"Apply to CMRI. Confirm the current value with CMRI.",flags:[],url:"https://www.cmrijeansforgenes.org.au/research/opportunities-for-research-students/cmri-phd-research-award"},
+ {r:12,n:"Data Intensive Drug Discovery Supplementary Scholarship",by:"USyd Precision Data Science Centre and Drug Discovery Initiative",cat:"inst",st:"round",d:"2027-09-14",when:"Expected Sep to Oct 2027",sub:"2026 window: 14 Sep to 31 Oct",val:"$10,000 p.a., up to 4 research periods",pay:["U"],
+  fit:"Data challenges in drug discovery. PhD in FMH, Science or Engineering with a USyd base stipend.",route:"Online form; SPDS or DDI membership.",flags:[],url:"https://www.sydney.edu.au/scholarships/d/postgraduate-research-supplementary-scholarship-in-data-intensiv.html"},
+ {r:8,n:"CSIRO Data61 PhD Scholarship",by:"CSIRO",cat:"ext",st:"rolling",d:"2026-12-15",when:"When projects are advertised",val:"$42,000 (yrs 1-2), $44,000 (yr 3+), + $5,000",pay:["S","N"],
+  fit:"Data science and AI projects co-supervised by Data61. International students in Australia or holding a student visa.",route:"Apply only through CSIRO's careers portal.",flags:[],url:"https://csiro.au/en/careers/Scholarships-student-opportunities/Postgraduate-programs-and-Scholarships/Data61-scholarships"},
+ {r:14,n:"American Australian Association Graduate Education Fund",by:"American Australian Association",cat:"ext",st:"round",d:"2027-08-01",when:"1 Aug to 30 Sep 2027",val:"Up to USD 40,000",pay:["F"],
+  fit:"Any field; PhD study in Australia by US citizens.",route:"Online application. Can sit alongside a USyd scholarship.",flags:["US citizens"],url:"https://americanaustralian.org/scholarships/"},
+ {r:16,n:"Fulbright U.S. Postgraduate Scholarship (Australia)",by:"Fulbright Australia",cat:"ext",st:"round",d:"2027-10-15",when:"2028 cycle: opens ~Apr, closes ~mid-Oct 2027",val:"Monthly stipend + airfare (up to A$4,000), up to 8 months",pay:["F"],
+  fit:"Any field. For US citizens living in the US who have not started the research.",route:"Through the Fulbright U.S. Student Program; needs a host invitation letter.",flags:["US citizens"],url:"https://www.fulbright.org.au/scholarships/fulbright-u-s-postgraduate-scholarship/"},
+ {r:15,n:"Rotary Foundation Global Grant Scholarship",by:"Rotary International",cat:"ext",st:"round",d:"2027-10-01",when:"Set by the local Rotary district",sub:"Districts often close around October",val:"Global grants from about USD 35,000; 1 to 4 yrs",pay:["F"],
+  fit:"Graduate study abroad in a Rotary area of focus, including disease prevention and treatment.",route:"Through a Rotary club in the applicant's home district.",flags:[],url:"https://www.rotary.org/en/our-programs/scholarships"},
+ {n:"NVIDIA Graduate Fellowship",by:"NVIDIA",cat:"ext",st:"later",d:"2027-09-30",when:"About 30 Sep to 30 Oct each year",val:"Up to USD 60,000 (stipend, tuition, fees)",pay:["S","T"],
+  fit:"Topics include healthcare, medical and life sciences. After the first PhD year.",route:"Online application; includes a summer internship at NVIDIA.",flags:["After year 1"],url:"https://research.nvidia.com/graduate-fellowships"},
+ {n:"Google PhD Fellowship (Australia and NZ)",by:"Google",cat:"ext",st:"later",d:"2028-03-05",when:"About Mar to Apr each year",val:"A$20,000, one year",pay:["U"],
+  fit:"Health research and ML foundations. First or second-year PhD.",route:"Nominated by the university.",flags:["After enrolment"],url:"https://research.google/programs-and-events/phd-fellowship/"},
+ {r:2,n:"Supervisor-funded project scholarship",by:"Supervisors' grants, via the USyd Scholarships Office",cat:"team",st:"create",d:"2026-12-16",when:"Any time; advert runs about 2 weeks",val:"At least $27,000 p.a.",pay:["S","N"],
+  fit:"A project scholarship written around a specific project and awarded competitively.",route:"Set up through the FMH HDR scholarships team; then the tuition nomination. Depends on funding.",flags:[],url:U.tuit},
+ {r:7,n:"Industry-sponsored stipend",by:"An industry partner",cat:"team",st:"create",d:"2026-12-16",when:"Any time",val:"At least $27,000 p.a.",pay:["S","N"],
+  fit:"A stipend funded by an industry partner for a defined project.",route:"Same competitive selection and tuition nomination path.",flags:[],url:U.tuitPdf}
 ];
 
 const $ = s => document.querySelector(s);
 const state = {cat:"all", sort:"date", tuit:false, q:""};
-try{ const s = JSON.parse(localStorage.getItem("andrei-funding-v1")||"null"); if(s) Object.assign(state, s); }catch(e){}
-function save(){ try{ localStorage.setItem("andrei-funding-v1", JSON.stringify(state)); }catch(e){} }
+try{ const s = JSON.parse(localStorage.getItem("fmh-funding-v2")||"null"); if(s) Object.assign(state, s); }catch(e){}
+function save(){ try{ localStorage.setItem("fmh-funding-v2", JSON.stringify(state)); }catch(e){} }
 const ORDER = {open:0, rolling:1, create:2, round:3, later:4};
-function daysLeft(d){ return Math.ceil((new Date(d+"T23:59:59") - TODAY)/86400000); }
+function daysLeft(d){ return Math.ceil((new Date(d+"T23:59:59") - new Date())/86400000); }
 function chip(st){ const [l,c] = STATUS[st]; return `<span class="chip ${c}">${l}</span>`; }
 function pays(p){ return `<div class="pays">${p.map(k=>`<span class="pay${PAY[k][1]?" full":""}">${PAY[k][0]}</span>`).join("")}</div>`; }
 function flags(f){ return f.length ? `<div class="flags">${f.map(x=>`<span class="flag">${x}</span>`).join("")}</div>` : ""; }
 function esc(s){ return String(s).replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c])); }
-function strip(s){ return s.replace(/<[^>]+>/g,""); }
 function urgency(r){ if(r.st!=="open") return ""; const n = daysLeft(r.d); if(n<0) return `<div class="left">Closed</div>`; return `<div class="left">${n===0?"Closes today":n+" day"+(n===1?"":"s")+" left"}</div>`; }
-
 function renderCats(){
   const opts = [["all","All"], ...CATS];
   $("#cats").innerHTML = opts.map(([k,l])=>`<button type="button" data-k="${k}" aria-pressed="${state.cat===k}">${l}</button>`).join("");
@@ -418,24 +344,23 @@ function row(r){
     <td class="name" data-l="Scholarship">${r.r?`<span class="ref">#${r.r}</span>`:""}<a href="${r.url}" target="_blank" rel="noopener">${esc(r.n)}</a><div class="by">${esc(r.by)}</div>${flags(r.flags)}</td>
     <td class="when" data-l="When">${chip(r.st)}<div class="d">${esc(r.when)}</div>${r.sub?`<div class="by">${esc(r.sub)}</div>`:""}${urgency(r)}</td>
     <td class="val" data-l="Value">${esc(r.val)}${pays(r.pay)}</td>
-    <td class="fit" data-l="How it fits">${r.fit}</td>
-    <td class="route" data-l="What it takes">${r.route}</td>
+    <td class="fit" data-l="Topic and eligibility">${esc(r.fit)}</td>
+    <td class="route" data-l="How to apply">${esc(r.route)}</td>
   </tr>`;
 }
 function renderRows(){
   const q = state.q.trim().toLowerCase();
-  let list = DATA.filter(r=>(state.cat==="all"||r.cat===state.cat) && (!state.tuit||r.pay.some(k=>PAY[k][1])) &&
-    (!q || strip([r.n,r.by,r.fit,r.route,r.when,r.flags.join(" ")].join(" ")).toLowerCase().includes(q)));
+  const list = DATA.filter(r=>(state.cat==="all"||r.cat===state.cat) && (!state.tuit||r.pay.some(k=>PAY[k][1])) &&
+    (!q || [r.n,r.by,r.fit,r.route,r.when,r.flags.join(" ")].join(" ").toLowerCase().includes(q)));
   const sorter = (a,b)=> ORDER[a.st]-ORDER[b.st] || a.d.localeCompare(b.d);
   let html = "";
   if(state.sort==="cat"){
     CATS.forEach(([k,l])=>{ const g = list.filter(r=>r.cat===k).sort(sorter);
       if(g.length) html += `<tr class="group"><td colspan="5">${l}<small>${CAT_NOTE[k]}</small></td></tr>` + g.map(row).join(""); });
-  } else { html = list.sort(sorter).map(row).join(""); }
+  } else { html = list.slice().sort(sorter).map(row).join(""); }
   $("#rows").innerHTML = html || `<tr><td colspan="5" style="color:var(--muted)">Nothing matches. Clear the search or pick another source.</td></tr>`;
-  $("#count").textContent = `${list.length} of ${DATA.length} sources`;
+  $("#count").textContent = `${list.length} of ${DATA.length} options`;
 }
-$("#watch").innerHTML = WATCH.map(([t,d])=>`<div><b>${esc(t)}</b><span>${esc(d)}</span></div>`).join("");
 $("#sort").value = state.sort; $("#tuit").checked = state.tuit; $("#q").value = state.q;
 $("#sort").addEventListener("change", e=>{ state.sort=e.target.value; save(); renderRows(); });
 $("#tuit").addEventListener("change", e=>{ state.tuit=e.target.checked; save(); renderRows(); });
